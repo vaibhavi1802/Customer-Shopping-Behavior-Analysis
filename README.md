@@ -165,7 +165,7 @@ pip install pandas sqlalchemy psycopg2-binary
 5. Execute the SQL queries using PostgreSQL.
 6. Open the Power BI `.pbix` file in Power BI Desktop.
 
-*Note: Update database connection details according to your local setup. Never upload passwords or credentials to GitHub.*
+*Note: Update database connection details according to your local setup.*
 
 ## 📚 11. Learning Outcomes
 
